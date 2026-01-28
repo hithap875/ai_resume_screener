@@ -19,12 +19,12 @@ AI-powered resume screening tool that analyzes resumes and helps shortlist candi
 
 ## How to Run
 ```bash
-# 1. Clone repository
+>> 1. Clone repository
 git clone https://github.com/hithap875/ai_resume_screener.git
 cd ai-resume-screener
 
-# 2. Install dependencies
+>> 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Run application
+>> 3. Run application
 streamlit run app.py
